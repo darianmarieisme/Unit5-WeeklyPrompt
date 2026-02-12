@@ -1,0 +1,4 @@
+Darian Bruce
+Unit 5 Weekly Prompt
+Question 3: When creating a dictionary, keys are used to reference the value. 
+What are the rules for creating ‘keys”? Are dictionaries ordered?
