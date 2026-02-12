@@ -3,8 +3,16 @@ Unit 5 Weekly Prompt
 Question 3: When creating a dictionary, keys are used to reference the value. 
 What are the rules for creating ‘keys”? Are dictionaries ordered?
 
-When writing keys for a dictionary in Python the rules are very broad. The values for
-writing a key can be any data type with the constriction that the data type is immutable.
-This would be data types like other dictionaries, tuples, strings, integers, and other 
-immutable data types. Because lists are nonimmutable, they can not be used as keys for
-dictionaries.
+When writing keys for a dictionary in Python the rules are very broad when it comes to
+what type of data can be used. The types of data for
+referencing a key can be any data type with the constriction that the data type is immutable.
+This would be data types like tuples, strings, integers, and generally other 
+immutable data types. Because lists and dictionaries are mutable, they can not be used as keys for
+dictionaries. The reason for this is that keys are important to remain constant for when they need
+to be referenced for their associating values.
+The syntax for dictionaries consists of being wrapped in curly braces. The content of the braces
+is what is important because this is the syntax for defining keys. They should include pairs of data that is 
+associated with each other (in the format key: value) with these pairs being separated
+by a comma.
+Dictionaries are ordered because they are stored in the order that the keys are added and the content
+of the keys can be accessed by referencing a specific key.
